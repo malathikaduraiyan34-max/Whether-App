@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>🌦 Weather App</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Forecast</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Search -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter City Name">
+
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- Weather Card -->
+        <div class="weather-card">
+
+            <img
+                id="weatherIcon"
+                src="https://openweathermap.org/img/wn/01d@2x.png"
+                alt="Weather Icon">
+
+            <h1 id="temperature">--°C</h1>
+
+            <h2 id="cityName">Chennai
+
+            <p id="description">Weather Description</p>
+
+        </div>
+
+        <!-- Weather Details -->
+
+        <div class="details">
+
+            <div class="card">
+                <h3>💧 Humidity</h3>
+                <p id="humidity">--%</p>
+            </div>
+
+            <div class="card">
+                <h3>💨 Wind Speed</h3>
+                <p id="wind">-- km/h</p>
+            </div>
+
+            <div class="card">
+                <h3>🌡 Feels Like</h3>
+                <p id="feels">--°C</p>
+            </div>
+
+            <div class="card">
+                <h3>👁 Visibility</h3>
+                <p id="visibility">-- km</p>
+            </div>
+
+        </div>
+
+        <!-- Forecast -->
+
+        <section class="forecast">
+
+            <h2>5-Day Forecast</h2>
+
+            <div class="forecast-container">
+
+                <div class="forecast-card">
+                    <p>Mon</p>
+                    <h3>30°C</h3>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Tue</p>
+                    <h3>31°C</h3>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Wed</p>
+                    <h3>29°C</h3>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Thu</p>
+                    <h3>28°C</h3>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Fri</p>
+                    <h3>32°C</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
